@@ -19,6 +19,7 @@
 
 - Stack is Python/Flask (not the typical Bolt JavaScript stack); entry point is `app.py`, serving on port 5000.
 - Dependencies installed and app confirmed to load without errors.
+- Environment lacks preinstalled pip; system Python is PEP 668 protected. Install packages with `python3 -m pip install --user --break-system-packages <pkg>` (bare `pip` is unavailable). Dependencies: Flask, NumPy, OpenCV, Matplotlib, Pillow — all verified importable.
 - Supabase integration intentionally not wired up: app is purely image processing with nothing to persist; revisit if storing results/history.
 - Optimization parameters (nests, iterations, abandonment rate) suggest a metaheuristic (e.g., cuckoo search) driving segmentation.
 
